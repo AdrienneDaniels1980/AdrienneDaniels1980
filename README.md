@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hello, I'm AdrienneDaniels1980 ✌️
 
-<!--
-**AdrienneDaniels1980/AdrienneDaniels1980** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data analyst · Serbian, Russian & a bit of Norwegian
 
-Here are some ideas to get you started:
+> Good evening, I'm a machine learning engineer. PHP tinkerer. Into woodworking. 🌊
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** Java, TypeScript, React & Node.js, Kotlin & Android, Python, Go & Rust, JavaScript & Node.js, PHP
+
+### Away from the keyboard
+
+- Into digital art
+- Always up for a good book recommendation
+
+### Spoken languages
+
+- Speaks Danish & Ukrainian
+
+### On my radar
+
+- developer tooling
+- CSS
+- testing
+
+### Who am I
+
+- 🎯 Interested in developer tooling and CSS
+- 🔭 Currently building a browser extension
+- 🌱 Learning Dutch and Lithuanian
+
+### What I'm up to
+
+- 🧪 Exploring performance
+- 📚 Learning Go and SQL
+
+_Thanks for stopping by!_
